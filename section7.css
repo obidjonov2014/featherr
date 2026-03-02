@@ -1,0 +1,36 @@
+#section7 {
+    padding: 1% 0px;
+}
+
+.section7-div-text h1 {
+    color: rgba(0, 0, 0, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+
+.section7-div-text p {
+    color: rgba(0, 0, 0, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section7-div-text small {
+    color: rgba(233, 103, 43, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section7-div-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section7-div-text {
+    width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}

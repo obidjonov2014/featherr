@@ -1,0 +1,36 @@
+.section4-text h1 {
+    color: rgba(0, 0, 0, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+
+.section4-text p {
+    color: rgba(0, 0, 0, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section4-text small {
+    color: rgba(233, 103, 43, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+}
+
+#section4 {
+    padding: 1% 0px;
+}
+
+.section4-div-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section4-text {
+    width: 570px;
+    display: flex;
+    flex-direction:column;
+    gap: 32px;
+}

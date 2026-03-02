@@ -1,0 +1,50 @@
+#section9 {
+    background-color: rgba(251, 248, 245, 1);
+    padding: 4% 0px;
+}
+
+.section9-div-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1400px;
+    margin: 0 auto;
+
+}
+
+.section9-div-text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid rgba(233, 103, 43, 1);
+    background-color: rgba(233, 103, 43, 1);
+    width: 500px;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+}
+
+.section9-div-text h3 {
+    color: rgba(255, 255, 255, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+
+.section9-div-text h1 {
+    color: rgba(255, 255, 255, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 37px;
+    text-align: center;
+}
+
+.section9-div-btn button {
+    background-color: rgba(255, 255, 255, 1);
+    padding: 15px 27px;
+    color: rgba(0, 0, 0, 1);
+    border: 1px solid rgba(255, 255, 255, 1);
+    border-radius: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+}
+
+

@@ -1,0 +1,99 @@
+#section2 {
+    background-color: rgba(251, 248, 245, 1);
+    width: 100%;
+}
+
+.section2 main {
+    max-width: 1400px;
+    margin: 0 auto
+}
+
+.main-div h1 {
+    margin-left: 770px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+}
+
+.section2-first p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section2-first {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(233, 103, 43, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 255px;
+    align-items: center;
+    justify-content: center;
+    height: 264.5px;
+}
+
+.section2-second p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section2-second {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(34, 93, 202, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 255px;
+    align-items: center;
+    justify-content: center;
+    height: 264.5px;
+}
+
+.section2-three p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section2-three {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(36, 41, 71, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 255px;
+    align-items: center;
+    justify-content: center;
+    height: 264.5px;
+}
+
+.section2-div-3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    padding: 45px;
+}
+
+.section2-four p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section2-four {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(222, 67, 51, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 255px;
+    align-items: center;
+    justify-content: center;
+    height: 264.5px;
+}

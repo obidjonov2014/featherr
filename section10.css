@@ -1,0 +1,114 @@
+#section10 {
+    background-color: rgba(251, 248, 245, 1);
+    padding: 6% 0px;
+}
+
+.section10-main-div {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 3% 0px;
+}
+
+.section10-h h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    color: rgba(0, 0, 0, 1);
+    text-align: center;
+}
+
+.section10-div-first {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(233, 103, 43, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 335px;
+    height: 210px;
+}
+
+.section10-div-first p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(0, 0, 0, 1);
+    font-size: 15px;
+}
+
+.section10-div-first small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section10-text {
+    margin-left: 20px;
+}
+
+.section10-star-first {
+    margin-left: 20px
+}
+
+.section10-div-second {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(34, 93, 202, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 335px;
+    height: 210px;
+}
+
+.section10-div-second p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(0, 0, 0, 1);
+    font-size: 15px;
+}
+
+.section10-div-second small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section10-text {
+    margin-left: 20px;
+}
+
+.section10-star-second {
+    margin-left: 20px
+}
+
+.section10-div-three {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 2px solid rgba(36, 41, 71, 1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 335px;
+    height: 210px;
+}
+
+.section10-div-three p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(0, 0, 0, 1);
+    font-size: 15px;
+}
+
+.section10-div-three small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.section10-text {
+    margin-left: 20px;
+}
+
+.section10-star-three {
+    margin-left: 20px
+}

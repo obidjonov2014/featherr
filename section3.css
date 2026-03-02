@@ -1,0 +1,25 @@
+.section3-div h1 {
+    color: rgba(0, 0, 0, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 41px;
+}
+
+.section3-div h2 {
+    color: rgba(0, 0, 0, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+}
+
+.section3-div {
+    width: 1090px;
+    margin-left: 470px;
+    max-width: 1400px;
+    margin: 0 auto; 
+    text-align: center;
+}
+
+#section3 {
+    padding: 8% 0px;
+    background-color: rgba(255, 255, 255, 1);
+    width: 100%;
+}
